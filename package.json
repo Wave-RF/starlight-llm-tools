@@ -73,12 +73,12 @@
   "devDependencies": {
     "@astrojs/starlight": "^0.42.6",
     "@biomejs/biome": "^2.4.15",
-    "@semantic-release/commit-analyzer": "13.0.1",
-    "@semantic-release/release-notes-generator": "14.1.1",
+    "@semantic-release/commit-analyzer": "14.0.0",
+    "@semantic-release/release-notes-generator": "15.0.1",
     "@types/node": "^26.6.5",
     "astro": "^7.4.0",
     "conventional-changelog-conventionalcommits": "9.3.1",
-    "semantic-release": "25.0.9",
+    "semantic-release": "26.0.2",
     "typescript": "^7.0.2"
   }
 }
